@@ -1,0 +1,10 @@
+# Generated data and results
+/data/raw/
+/data/processed/
+/results/
+
+# Environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/

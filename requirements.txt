@@ -1,0 +1,20 @@
+# Python packages of the scripts in this repository, installed with
+#     pip install -r requirements.txt
+# The lower bounds are the versions the results were made with
+
+# Data
+numpy>=2.5
+pandas>=3.1
+requests>=2.34
+lxml>=6.2
+yfinance>=1.8
+
+# Models
+arch>=9.0
+scipy>=1.18
+torch>=2.15
+joblib>=1.6
+
+# Figures and tests
+matplotlib>=3.11
+pytest>=9.2
